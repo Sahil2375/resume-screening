@@ -2,7 +2,6 @@
 import numpy as np
 from app.embeddings import text_to_embedding
 
-
 def cosine(a, b):
     a = np.array(a, dtype=float)
     b = np.array(b, dtype=float)

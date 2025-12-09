@@ -3,6 +3,7 @@ from typing import Optional, List
 from datetime import datetime
 
 
+
 class JobCreate(BaseModel):
     title: str
     description: str

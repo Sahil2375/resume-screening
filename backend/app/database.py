@@ -10,6 +10,7 @@ engine = create_engine(
     future=True  # optional, recommended for SQLAlchemy 2.0 style
 )
 
+
 # Session factory
 SessionLocal = sessionmaker(
     autocommit=False,

@@ -25,6 +25,7 @@ def create_job(job_in: dict, db: Session = Depends(get_db)):
     return {"id": job.id}
 
 
+
 @router.get("/jobs/{job_id}/rank")
 def rank_candidates(job_id: int, top: int = 10, db: Session = Depends(get_db)):
     job = db.query(Job).filter(Job.id == job_id).first()

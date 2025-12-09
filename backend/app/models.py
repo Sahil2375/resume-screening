@@ -15,6 +15,7 @@ class Job(Base):
     embedding = Column(Text, nullable=True)
 
 
+
 class Candidate(Base):
     __tablename__ = "candidates"
     id = Column(Integer, primary_key=True, index=True)
